@@ -2,7 +2,9 @@
 $ whoami
 Trần Ngô Anh Quân (aka Noah Trần, Shiro, Coder-Blue)
 
-$ cat /etc/motd
+$ uname -n
 Computer Networks & Data Communications @ UIT (VNU-HCM)
+
+$ cat /etc/motd
 I code for fun
 ```
